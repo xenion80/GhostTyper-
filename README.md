@@ -328,7 +328,7 @@ Creating a Windows installer requires the WiX Toolset.
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/xenion80/GhostTyper-
 cd KeyStrokes
 ```
 
