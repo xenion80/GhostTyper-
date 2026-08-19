@@ -1,0 +1,11 @@
+# Compiled Java classes
+out/
+
+# Packaging output
+package/
+
+# Temporary packaging workspace
+app/
+
+# Personal sound pack
+sounds/friends/
